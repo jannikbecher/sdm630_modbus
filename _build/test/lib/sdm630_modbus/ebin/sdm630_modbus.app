@@ -1,0 +1,11 @@
+{application,sdm630_modbus,
+             [{modules,['Elixir.Sdm630Modbus',
+                        'Elixir.Sdm630Modbus.Connection',
+                        'Elixir.Sdm630Modbus.DataTypes',
+                        'Elixir.Sdm630Modbus.Registers.Holding',
+                        'Elixir.Sdm630Modbus.Registers.Input']},
+              {optional_applications,[]},
+              {applications,[kernel,stdlib,elixir,logger,modbux]},
+              {description,"Eastron SDM630 three-phase energy meter Modbus RTU/TCP protocol implementation"},
+              {registered,[]},
+              {vsn,"0.1.0"}]}.
